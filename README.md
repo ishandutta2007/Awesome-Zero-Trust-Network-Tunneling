@@ -18,12 +18,12 @@ Whether you are searching for a **self-hosted Cloudflare Tunnel alternative**, a
 
 ## 📑 Table of Contents
 - [📊 Sector Overview & Market Dynamics](#-sector-overview--market-dynamics)
-- [☁️ SaaS/Hosted Platforms](#-saashosted-platforms)
-- [🛠️ Open-Source GitHub Projects](#-open-source-github-projects)
+- [☁️ SaaS/Hosted Platforms](#%EF%B8%8F-saashosted-platforms)
+- [🛠️ Open-Source GitHub Projects](#%EF%B8%8F-open-source-github-projects)
 - [🧭 Selection Guide: Choosing a Zero Trust Tunnel](#-selection-guide-choosing-a-zero-trust-tunnel)
 - [❓ Frequently Asked Questions (FAQ)](#-frequently-asked-questions-faq)
 - [🤝 How to Contribute](#-how-to-contribute)
-- [⚠️ Disclaimer](#-disclaimer)
+- [⚠️ Disclaimer](#%EF%B8%8F-disclaimer)
 
 ## 📊 Sector Overview & Market Dynamics
 
