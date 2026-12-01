@@ -2,6 +2,16 @@
   <img src="assets/banner.svg" alt="Awesome Zero Trust Network Tunneling Banner" width="100%" />
 </p>
 
+<p align="center">
+  <a href="https://github.com/ishandutta2007/Awesome-Awesome-Awesome"><img src="https://img.shields.io/badge/Awesome-%E2%9C%94-blueviolet?style=flat-square&logo=github" alt="Awesome"/></a>
+  <a href="https://discord.gg/jc4xtF58Ve"><img src="https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord" /></a>
+  <a href="https://github.com/ishandutta2007/Awesome-Zero-Trust-Network-Tunneling/stargazers"><img src="https://img.shields.io/github/stars/ishandutta2007/Awesome-Zero-Trust-Network-Tunneling?style=flat-square&logo=github&color=gold" alt="GitHub stars" /></a>
+  <a href="https://github.com/ishandutta2007/Awesome-Zero-Trust-Network-Tunneling/network/members"><img src="https://img.shields.io/github/forks/ishandutta2007/Awesome-Zero-Trust-Network-Tunneling?style=flat-square&logo=github&color=blue" alt="GitHub forks" /></a>
+  <a href="https://github.com/ishandutta2007/Awesome-Zero-Trust-Network-Tunneling/blob/main/LICENSE"><img src="https://img.shields.io/github/license/ishandutta2007/Awesome-Zero-Trust-Network-Tunneling?style=flat-square&color=green" alt="License" /></a>
+  <a href="https://github.com/ishandutta2007/Awesome-Zero-Trust-Network-Tunneling/commits/main"><img src="https://img.shields.io/github/last-commit/ishandutta2007/Awesome-Zero-Trust-Network-Tunneling?style=flat-square&color=teal" alt="Last commit" /></a>
+  <a href="https://github.com/ishandutta2007/Awesome-Zero-Trust-Network-Tunneling/pulls"><img src="https://img.shields.io/badge/PRs-welcome-brightgreen?style=flat-square" alt="PRs Welcome" /></a>
+</p>
+
 # 🛡️ Awesome Zero Trust Network Tunneling — Curated ZTNA, Reverse Proxy & Secure Ingress Guide
 
 **🔐 Curated Directory of Zero Trust Network Access (ZTNA) SaaS Platforms, Self-Hosted Reverse Proxies & Open-Source Tunneling Tools**  
