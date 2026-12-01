@@ -1,0 +1,168 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 340" width="1200" height="340" role="img" aria-label="Awesome Zero Trust Network Tunneling Banner">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#050811" />
+      <stop offset="50%" stop-color="#0b1326" />
+      <stop offset="100%" stop-color="#061621" />
+    </linearGradient>
+
+    <radialGradient id="glowCyan" cx="22%" cy="30%" r="50%">
+      <stop offset="0%" stop-color="#06b6d4" stop-opacity="0.22" />
+      <stop offset="100%" stop-color="#06b6d4" stop-opacity="0" />
+    </radialGradient>
+
+    <radialGradient id="glowEmerald" cx="80%" cy="70%" r="50%">
+      <stop offset="0%" stop-color="#10b981" stop-opacity="0.20" />
+      <stop offset="100%" stop-color="#10b981" stop-opacity="0" />
+    </radialGradient>
+
+    <linearGradient id="tunnelBeam" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.2" />
+      <stop offset="50%" stop-color="#22d3ee" stop-opacity="0.9" />
+      <stop offset="100%" stop-color="#10b981" stop-opacity="0.25" />
+    </linearGradient>
+
+    <linearGradient id="titleGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#f8fafc" />
+      <stop offset="65%" stop-color="#e0f2fe" />
+      <stop offset="100%" stop-color="#67e8f9" />
+    </linearGradient>
+
+    <linearGradient id="cardBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#081020" stop-opacity="0.90" />
+      <stop offset="100%" stop-color="#0b1829" stop-opacity="0.86" />
+    </linearGradient>
+
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#1e293b" stroke-width="0.8" stroke-opacity="0.45" />
+    </pattern>
+
+    <!-- Tunnel flow paths for animated packets (kept strictly in background / bottom lane) -->
+    <path id="flowTopLeft" d="M 45 95 C 120 95, 130 125, 195 125" />
+    <path id="flowTopRight" d="M 1005 125 C 1070 125, 1080 95, 1155 95" />
+    <path id="flowMain" d="M 90 278 C 280 278, 360 278, 600 278 C 840 278, 920 278, 1110 278" />
+    <path id="flowArcUpper" d="M 90 278 Q 600 232 1110 278" />
+  </defs>
+
+  <!-- LAYER 1: Background & Atmospheric Grid -->
+  <g id="layer-background">
+    <rect width="1200" height="340" rx="16" fill="url(#bgGrad)" />
+    <rect width="1200" height="340" rx="16" fill="url(#grid)" />
+    <rect width="1200" height="340" rx="16" fill="url(#glowCyan)" />
+    <rect width="1200" height="340" rx="16" fill="url(#glowEmerald)" />
+    <rect x="1" y="1" width="1198" height="338" rx="15" fill="none" stroke="#1e293b" stroke-width="2" />
+  </g>
+
+  <!-- LAYER 2: Dynamic Animated Network Tunnel Elements (Behind Foreground Title Card) -->
+  <g id="layer-animated-tunnels">
+    <!-- Left & Right Perimeter Nodes -->
+    <g opacity="0.85">
+      <circle cx="48" cy="95" r="18" fill="#0f172a" stroke="#38bdf8" stroke-width="1.5" />
+      <circle cx="48" cy="95" r="6" fill="#38bdf8" />
+      <circle cx="48" cy="95" r="18" fill="none" stroke="#38bdf8" stroke-width="1.2">
+        <animate attributeName="r" values="18;32;18" dur="3.6s" repeatCount="indefinite" />
+        <animate attributeName="opacity" values="0.7;0;0.7" dur="3.6s" repeatCount="indefinite" />
+      </circle>
+
+      <circle cx="1152" cy="95" r="18" fill="#0f172a" stroke="#10b981" stroke-width="1.5" />
+      <circle cx="1152" cy="95" r="6" fill="#10b981" />
+      <circle cx="1152" cy="95" r="18" fill="none" stroke="#10b981" stroke-width="1.2">
+        <animate attributeName="r" values="18;32;18" dur="3.6s" begin="1.8s" repeatCount="indefinite" />
+        <animate attributeName="opacity" values="0.7;0;0.7" dur="3.6s" begin="1.8s" repeatCount="indefinite" />
+      </circle>
+    </g>
+
+    <!-- Side feeder lines -->
+    <use href="#flowTopLeft" fill="none" stroke="#38bdf8" stroke-width="1.5" stroke-dasharray="5 5" stroke-opacity="0.55">
+      <animate attributeName="stroke-dashoffset" from="20" to="0" dur="1.4s" repeatCount="indefinite" />
+    </use>
+    <use href="#flowTopRight" fill="none" stroke="#10b981" stroke-width="1.5" stroke-dasharray="5 5" stroke-opacity="0.55">
+      <animate attributeName="stroke-dashoffset" from="20" to="0" dur="1.4s" repeatCount="indefinite" />
+    </use>
+
+    <!-- Bottom Zero-Trust Outbound Tunnel Pipeline (y=250..308, well below hero card) -->
+    <use href="#flowMain" fill="none" stroke="url(#tunnelBeam)" stroke-width="3" />
+    <use href="#flowMain" fill="none" stroke="#67e8f9" stroke-width="1.5" stroke-dasharray="10 10" stroke-opacity="0.8">
+      <animate attributeName="stroke-dashoffset" from="40" to="0" dur="1.2s" repeatCount="indefinite" />
+    </use>
+    <use href="#flowArcUpper" fill="none" stroke="#38bdf8" stroke-width="1" stroke-dasharray="4 8" stroke-opacity="0.45">
+      <animate attributeName="stroke-dashoffset" from="24" to="0" dur="1.8s" repeatCount="indefinite" />
+    </use>
+
+    <!-- Animated Encrypted Packets traveling outbound -->
+    <circle r="4.5" fill="#38bdf8">
+      <animateMotion dur="3.2s" repeatCount="indefinite">
+        <mpath href="#flowMain" />
+      </animateMotion>
+    </circle>
+    <circle r="4" fill="#10b981">
+      <animateMotion dur="3.2s" begin="1.1s" repeatCount="indefinite">
+        <mpath href="#flowMain" />
+      </animateMotion>
+    </circle>
+    <circle r="3.5" fill="#a78bfa">
+      <animateMotion dur="4.0s" begin="0.6s" repeatCount="indefinite">
+        <mpath href="#flowArcUpper" />
+      </animateMotion>
+    </circle>
+
+    <!-- Bottom Architecture Pills (Strictly at y=256..298, never obscuring title) -->
+    <g font-family="ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="12" font-weight="600">
+      <!-- Origin Pill -->
+      <rect x="64" y="258" width="166" height="40" rx="20" fill="#0f172a" stroke="#38bdf8" stroke-width="1.4" />
+      <circle cx="88" cy="278" r="5" fill="#38bdf8">
+        <animate attributeName="opacity" values="1;0.35;1" dur="2s" repeatCount="indefinite" />
+      </circle>
+      <text x="102" y="282" fill="#e2e8f0">Private Origin (NAT)</text>
+
+      <!-- Policy Pill -->
+      <rect x="336" y="258" width="184" height="40" rx="20" fill="#0f172a" stroke="#6366f1" stroke-width="1.4" />
+      <circle cx="360" cy="278" r="5" fill="#818cf8">
+        <animate attributeName="opacity" values="1;0.35;1" dur="2s" begin="0.5s" repeatCount="indefinite" />
+      </circle>
+      <text x="374" y="282" fill="#e2e8f0">Identity / OIDC / mTLS</text>
+
+      <!-- Encrypted Tunnel Pill -->
+      <rect x="652" y="258" width="186" height="40" rx="20" fill="#0f172a" stroke="#22d3ee" stroke-width="1.4" />
+      <circle cx="676" cy="278" r="5" fill="#22d3ee">
+        <animate attributeName="opacity" values="1;0.35;1" dur="2s" begin="1s" repeatCount="indefinite" />
+      </circle>
+      <text x="690" y="282" fill="#e2e8f0">Outbound TLS / WG</text>
+
+      <!-- Edge Ingress Pill -->
+      <rect x="964" y="258" width="172" height="40" rx="20" fill="#0f172a" stroke="#10b981" stroke-width="1.4" />
+      <circle cx="988" cy="278" r="5" fill="#10b981">
+        <animate attributeName="opacity" values="1;0.35;1" dur="2s" begin="1.5s" repeatCount="indefinite" />
+      </circle>
+      <text x="1002" y="282" fill="#e2e8f0">Zero-Port Ingress</text>
+    </g>
+  </g>
+
+  <!-- LAYER 3: FOREGROUND Title & Subtitle Card (Always on top, high-contrast scrim) -->
+  <g id="layer-foreground-hero">
+    <!-- Protective opaque/frosted card so dynamic elements never bleed through -->
+    <rect x="170" y="34" width="860" height="190" rx="18" fill="url(#cardBg)" stroke="#22d3ee" stroke-opacity="0.45" stroke-width="1.5" />
+
+    <!-- Top badge inside hero card -->
+    <rect x="462" y="50" width="276" height="26" rx="13" fill="#0e293d" stroke="#38bdf8" stroke-opacity="0.55" stroke-width="1" />
+    <circle cx="480" cy="63" r="4" fill="#10b981">
+      <animate attributeName="opacity" values="1;0.4;1" dur="1.8s" repeatCount="indefinite" />
+    </circle>
+    <text x="606" y="67" text-anchor="middle" font-family="ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="700" letter-spacing="1.2" fill="#7dd3fc">
+      CURATED ZTNA &amp; SECURE INGRESS
+    </text>
+
+    <!-- Foreground Main Title -->
+    <text x="600" y="132" text-anchor="middle" font-family="ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="40" font-weight="800" letter-spacing="-0.6" fill="url(#titleGrad)">
+      Awesome Zero Trust Network Tunneling
+    </text>
+
+    <!-- Foreground Subtitle -->
+    <text x="600" y="170" text-anchor="middle" font-family="ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="17" font-weight="500" fill="#cbd5e1">
+      Identity-Aware Tunnels  •  Self-Hosted Reverse Proxies  •  Zero Open Firewall Ports
+    </text>
+
+    <!-- Subtle highlight bar -->
+    <rect x="470" y="192" width="260" height="3" rx="1.5" fill="url(#tunnelBeam)" />
+  </g>
+</svg>

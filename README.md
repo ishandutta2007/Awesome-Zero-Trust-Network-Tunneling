@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="assets/banner.svg" alt="Awesome Zero Trust Network Tunneling Banner" width="100%" />
+</p>
+
 # Awesome Zero Trust Network Tunneling — Curated ZTNA, Reverse Proxy & Secure Ingress Guide
 
 **Curated Directory of Zero Trust Network Access (ZTNA) SaaS Platforms, Self-Hosted Reverse Proxies & Open-Source Tunneling Tools**  
