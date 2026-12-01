@@ -15,10 +15,15 @@ This repository tracks notable **SaaS platforms** and **open-source projects** f
 Contributions welcome! Open a PR to add/update entries. Keep descriptions factual and link to official sites.
 
 ## Table of Contents
-- [SaaS/Hosted Platforms](#saas-hosted-platforms)
+- [Sector Overview & Market Dynamics](#sector-overview--market-dynamics)
+- [SaaS/Hosted Platforms](#saashosted-platforms)
 - [Open-Source GitHub Projects](#open-source-github-projects)
 - [How to Contribute](#how-to-contribute)
 - [Disclaimer](#disclaimer)
+
+## Sector Overview & Market Dynamics
+
+The standalone **Zero Trust Network Access (ZTNA)** and network tunneling market is estimated at **$1.6B–$2.4B in 2026** (growing at ~24% CAGR toward $11B by 2033, with broader platform-bundled ZTNA/SASE exceeding $47B) as organizations replace legacy VPNs and open firewall ports with identity-aware, outbound-only ingress. The sector is **moderately concentrated at the enterprise top**—where SASE/SSE platform heavyweights (Cloudflare, Zscaler, Palo Alto Networks, Microsoft, Cisco) capture consolidated budgets—while remaining **fragmented across developer, DevOps, and self-hosted segments**, allowing specialized cloud vendors (Tailscale, Teleport, Twingate, ngrok) and open-source tools to flourish.
 
 ## SaaS/Hosted Platforms
 
