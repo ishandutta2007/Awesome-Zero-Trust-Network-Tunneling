@@ -36,6 +36,7 @@ Whether you are searching for a **self-hosted Cloudflare Tunnel alternative**, a
 - [🤝 How to Contribute](#-how-to-contribute)
 - [⚠️ Disclaimer](#%EF%B8%8F-disclaimer)
 - [Star History](#star-history)
+- [💖 Support](#-support)
 
 ## 📊 Sector Overview & Market Dynamics
 
@@ -191,6 +192,20 @@ Pair a transport tunnel (`frp`, `rathole`, `sish`, `Caddy`, or `Traefik`) with a
 
 <!-- [![Star History Chart](https://star-history.dera.page/svg?repos=ishandutta2007/Awesome-Zero-Trust-Network-Tunneling&type=date&legend=top-left)](https://star-history.dera.page/#ishandutta2007/Awesome-Zero-Trust-Network-Tunneling&type=date&legend=top-left) -->
 [![Star History Chart](https://www.star-history.com/svg?repos=ishandutta2007/Awesome-Zero-Trust-Network-Tunneling&type=date&legend=top-left)](https://www.star-history.com/#ishandutta2007/Awesome-Zero-Trust-Network-Tunneling&type=date&legend=top-left)
+
+## 💖 Support
+
+🙏 Thank you for checking out **Awesome Zero Trust Network Tunneling**! Keeping curated resources up to date with accurate pricing, free-tier benchmarks, and active open-source projects takes ongoing research and community effort.
+
+If this repository helped you or your team:
+- ⭐ **Star** the repo so others can discover it
+- 🍴 **Fork** it and submit PRs with new tools or updates
+- 📣 **Share** it with fellow homelab operators, developers, and security engineers
+- ☕ **Buy me a coffee / Sponsor** my open-source curations via the **[GitHub Sponsors Dashboard](https://github.com/sponsors/ishandutta2007)**
+
+<p align="left">
+  <a href="https://github.com/sponsors/ishandutta2007"><img src="https://img.shields.io/badge/Buy%20Me%20a%20Coffee%20%E2%98%95-Sponsor%20on%20GitHub-ea4aaa?style=for-the-badge&logo=githubsponsors&logoColor=white" alt="Sponsor on GitHub" /></a>
+</p>
 
 ---
 
