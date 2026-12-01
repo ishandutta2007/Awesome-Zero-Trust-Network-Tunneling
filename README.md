@@ -1,23 +1,23 @@
-# Awesome-Zero-Trust-Network-Tunneling
+# Awesome Zero Trust Network Tunneling — Curated ZTNA, Reverse Proxy & Secure Ingress Guide
 
-## Top Zero Trust Network Tunneling Ecosystem
+**Curated Directory of Zero Trust Network Access (ZTNA) SaaS Platforms, Self-Hosted Reverse Proxies & Open-Source Tunneling Tools**  
+*Focused on Identity-Aware Tunnels, NAT Traversal, WireGuard Mesh VPNs & Secure Ingress Without Open Ports*  
+**Last updated: December 2026**
 
-**Curated List of SaaS Products & Open-Source GitHub Projects**  
-*Focused on Identity-Aware Tunnels, Reverse Proxies & Secure Ingress*  
-**Last updated: March 2026**
+This repository tracks the top **SaaS platforms** and **open-source GitHub projects** for **Zero Trust Network Tunneling**. Zero trust tunneling tools expose local, homelab, and private cloud services to the internet without opening inbound firewall ports—replacing legacy IPsec/OpenVPN setups and static port-forwarding with outbound-only encrypted tunnels, OIDC/SAML single sign-on, mutual TLS (mTLS), and least-privilege access policies.
 
-This repository tracks notable **SaaS platforms** and **open-source projects** for **Zero Trust Network Tunneling**. These tools expose local services to the internet without opening inbound firewall ports, replacing traditional VPNs and port-forwarding with outbound-only connections, identity-based access policies, and encrypted tunnels.
+Whether you are searching for a **self-hosted Cloudflare Tunnel alternative**, an **open-source ngrok alternative**, a **WireGuard-based ZTNA mesh**, or an **identity-aware reverse proxy** for Kubernetes and homelab infrastructure, this guide compares pricing, free tier limits, company scale, and GitHub community adoption side by side.
 
-**Examples** include Cloudflare Tunnel, ngrok, Tailscale Funnel, Teleport, Twingate, Pomerium, bore, localtunnel, Pangolin, Inlets, and their open-source equivalents (the category leaders and notable projects).
+> **Open-source emphasis**: The open-source directory below is ranked by live GitHub star counts and covers self-hosted tunnel servers (`frp`, `rathole`, `bore`, `sish`), identity-aware proxies (`Pomerium`, `Authelia`, `OAuth2 Proxy`, `Ory Oathkeeper`), and programmable zero trust overlays (`Headscale`, `NetBird`, `OpenZiti`, `Pangolin`, `Octelium`).
 
-**Open-source emphasis**: This section is heavily expanded with every major active project for self-hosted tunnel servers, transparent reverse proxy pipelines, and privacy-respecting ingress—ideal for homelab operators, developers, and security teams who want zero trust connectivity without per-endpoint SaaS pricing.
-
-Contributions welcome! Open a PR to add/update entries. Keep descriptions factual and link to official sites.
+Contributions welcome! Open a pull request to add or update entries.
 
 ## Table of Contents
 - [Sector Overview & Market Dynamics](#sector-overview--market-dynamics)
 - [SaaS/Hosted Platforms](#saashosted-platforms)
 - [Open-Source GitHub Projects](#open-source-github-projects)
+- [Selection Guide: Choosing a Zero Trust Tunnel](#selection-guide-choosing-a-zero-trust-tunnel)
+- [Frequently Asked Questions (FAQ)](#frequently-asked-questions-faq)
 - [How to Contribute](#how-to-contribute)
 - [Disclaimer](#disclaimer)
 
@@ -133,6 +133,27 @@ Sorted by GitHub star count (descending). Each star badge links directly to the 
 
 **Frameworks for building custom systems**: Combine **Pangolin** or **Octelium** for identity-aware web app exposure, **Gatecrash** for SSH-based tunnels with automatic TLS, and **bore** or **rathole** for lightweight TCP forwarding. Use **Headscale**, **NetBird**, or **DefGuard** for self-hosted WireGuard mesh coordination. For production web ingress, pair **frp**, **sish**, **Caddy**, or **Traefik** with an identity-aware proxy like **Pomerium**, **Authelia**, **OAuth2 Proxy**, or **Ory Oathkeeper**.
 
+## Selection Guide: Choosing a Zero Trust Tunnel
+
+| Use Case / Search Intent | Recommended Open-Source Tools | Recommended SaaS Platforms |
+| :--- | :--- | :--- |
+| **Self-Hosted Cloudflare Tunnel Alternative** | Pangolin, frp, Gatecrash, Octelium | Cloudflare Tunnel (`cloudflared`) |
+| **Open-Source ngrok Alternative** | bore, rathole, sish, tunnelto, localtunnel | ngrok, Inlets |
+| **WireGuard Zero Trust Mesh / VPN Replacement** | Headscale, NetBird, DefGuard, Nebula, ZeroTier | Tailscale Funnel, Twingate |
+| **Identity-Aware Reverse Proxy (OIDC / MFA / mTLS)** | Pomerium, Authelia, OAuth2 Proxy, Ory Oathkeeper | Pomerium Zero, Teleport |
+| **NAT Traversal & Firewall Bypass (TCP/UDP/SSH)** | frp, nps, Chisel, GOST, sshuttle, inlets-pro | Inlets, ngrok |
+
+## Frequently Asked Questions (FAQ)
+
+### What is Zero Trust Network Tunneling?
+Zero trust network tunneling establishes **outbound-only encrypted connections** from private servers, containers, or homelab nodes to an edge relay or reverse proxy. Unlike traditional port forwarding or perimeter VPNs, inbound firewall ports remain closed and every request or session is authenticated and authorized per identity, device posture, and application route.
+
+### What are the best open-source alternatives to Cloudflare Tunnel and ngrok?
+For full web app ingress with zero-trust auth and dashboards, **Pangolin**, **Octelium**, and **Gatecrash** provide self-hosted Cloudflare Tunnel-like workflows. For lightweight developer HTTP/TCP port exposure (similar to ngrok), **frp**, **rathole**, **sish**, **bore**, and **tunnelto** are the leading self-hostable options.
+
+### How do I add SSO/MFA authentication to a self-hosted tunnel?
+Pair a transport tunnel (`frp`, `rathole`, `sish`, `Caddy`, or `Traefik`) with an identity-aware access proxy such as **Pomerium**, **Authelia**, **OAuth2 Proxy**, or **Ory Oathkeeper** to enforce OIDC, SAML, passkeys, or hardware-key MFA before traffic reaches internal services.
+
 ## How to Contribute
 
 1. Fork the repo.
@@ -148,7 +169,7 @@ Star the repo if you find it useful!
 - Zero trust tunneling tools expose services to the internet; always pair tunnels with authentication/authorization layers (Access policies, OIDC, mTLS) and review what you expose.
 - Free tiers have limits (request counts, ephemeral URLs, port restrictions) that may not suit production workloads; verify current terms on official pricing pages.
 - Self-hosted tunnel servers require a publicly reachable VPS, DNS configuration, and TLS certificate management; secure the admin interfaces appropriately.
-- Tailscale Funnel remains in beta and has fixed port constraints and bandwidth limits; it is not a replacement for a full identity-aware proxy for sensitive applications [citation:11].
+- Tailscale Funnel has fixed port constraints (443, 8443, 10000) and bandwidth limits; it is not a replacement for a full identity-aware proxy for sensitive applications.
 
 ---
 
