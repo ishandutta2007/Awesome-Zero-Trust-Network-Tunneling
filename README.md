@@ -35,6 +35,7 @@ Whether you are searching for a **self-hosted Cloudflare Tunnel alternative**, a
 - [❓ Frequently Asked Questions (FAQ)](#-frequently-asked-questions-faq)
 - [🤝 How to Contribute](#-how-to-contribute)
 - [⚠️ Disclaimer](#%EF%B8%8F-disclaimer)
+- [Star History](#star-history)
 
 ## 📊 Sector Overview & Market Dynamics
 
@@ -185,6 +186,11 @@ Pair a transport tunnel (`frp`, `rathole`, `sish`, `Caddy`, or `Traefik`) with a
 - 💳 Free tiers have limits (request counts, ephemeral URLs, port restrictions) that may not suit production workloads; verify current terms on official pricing pages.
 - 🖥️ Self-hosted tunnel servers require a publicly reachable VPS, DNS configuration, and TLS certificate management; secure the admin interfaces appropriately.
 - 🚦 Tailscale Funnel has fixed port constraints (443, 8443, 10000) and bandwidth limits; it is not a replacement for a full identity-aware proxy for sensitive applications.
+
+##  Star History
+
+<!-- [![Star History Chart](https://star-history.dera.page/svg?repos=ishandutta2007/Awesome-Zero-Trust-Network-Tunneling&type=date&legend=top-left)](https://star-history.dera.page/#ishandutta2007/Awesome-Zero-Trust-Network-Tunneling&type=date&legend=top-left) -->
+[![Star History Chart](https://www.star-history.com/svg?repos=ishandutta2007/Awesome-Zero-Trust-Network-Tunneling&type=date&legend=top-left)](https://www.star-history.com/#ishandutta2007/Awesome-Zero-Trust-Network-Tunneling&type=date&legend=top-left)
 
 ---
 
