@@ -22,26 +22,15 @@ Contributions welcome! Open a PR to add/update entries. Keep descriptions factua
 
 ## SaaS/Hosted Platforms
 
-- **[Cloudflare Tunnel (cloudflared)](https://developers.cloudflare.com/tunnel/)**  
-  Outbound-only daemon that connects origins to Cloudflare's edge, publishing services on custom hostnames with optional Access policies; Quick Tunnels are ephemeral and free, while Named Tunnels provide stable hostnames; accounts include 1,000 tunnels at no cost, with additional capacity at $4.50/tunnel/month [citation:2][citation:9].
-
-- **[ngrok](https://ngrok.com/)**  
-  Popular tunneling platform with a free tier (1 dev domain, 20k requests/month) and pay-as-you-go plans ($20/month base with usage credit); supports HTTP/TCP/TLS tunnels, custom domains, Traffic Policy (TPU-based), and endpoint pooling [citation:3][citation:10].
-
-- **[Tailscale Funnel](https://tailscale.com/kb/1223/funnel/)**  
-  Public-internet egress for Tailscale's mesh VPN, exposing a local service via `https://<machine>.<tailnet>.ts.net`; free across all plans, requires Tailscale 1.38.3+, and only supports ports 443, 8443, and 10000; TLS terminates on your node, not the relay [citation:4][citation:11].
-
-- **[Teleport](https://goteleport.com/)**  
-  Identity-aware access plane for infrastructure (SSH, Kubernetes, databases, RDP, web apps) using short-lived certificates; Community edition is open source, with enterprise features (OIDC/SAML, device trust) in commercial tiers.
-
-- **[Twingate](https://www.twingate.com/)**  
-  Zero trust access platform with an Identity Firewall extending granular, just-in-time permissions to users, services, and AI agents; no public endpoints exposed.
-
-- **[Pomerium](https://www.pomerium.com/)**  
-  Identity-aware reverse proxy (open-source core) with per-request authorization against OIDC/SAML providers; supports context-aware policies and Kubernetes ingress.
-
-- **[Inlets](https://inlets.dev/)**  
-  Tunnel and reverse proxy for exposing local services, with a commercial Pro edition and an open-source core; supports WebSocket, TCP, and HTTP tunnels.
+| Product | Description | Pricing (Starting Paid Tier) | Free Tier Limit |
+| :--- | :--- | :--- | :--- |
+| **[Cloudflare Tunnel (cloudflared)](https://developers.cloudflare.com/tunnel/)** | Outbound-only daemon connecting origins to Cloudflare's edge with optional Zero Trust Access policies, Quick Tunnels, and Named Tunnels. | **$7/user/month** (Zero Trust Pay-as-you-go); additional tunnels beyond 1,000 are **$4.50/tunnel/month** | **Free forever**: up to **50 users**, **1,000 tunnels**, 150k DNS queries/seat/mo avg, 2 read-only CASB integrations, 24h log retention (ephemeral Quick Tunnels free) |
+| **[ngrok](https://ngrok.com/)** | Developer-first ingress and tunneling platform supporting HTTP/TCP/TLS tunnels, Traffic Policy, and endpoint pooling. | **$10/month** monthly (**$8/month** annual) for Hobbyist ($10 credit); Pay-as-you-go from **$20/month** base (+$0.10/GB egress) | **Free forever**: **1 dev domain** (with browser warning interstitial), **1 GB egress/mo**, **20k HTTP req/mo**, **5k TCP conn/mo** (card required), **3 online endpoints**, 3 agents |
+| **[Tailscale Funnel](https://tailscale.com/kb/1223/funnel/)** | Public-internet ingress for Tailscale's WireGuard mesh VPN exposing local services via `*.ts.net` with node-terminated TLS. | **$8/user/month** (Standard plan for commercial teams; Funnel carries no extra per-feature fee) | **Free forever** (Personal, non-commercial): up to **6 users**, **unlimited devices**, **3 ACL groups**, 50 tagged resources, 1,000 ephemeral mins/mo; Funnel limited to ports **443, 8443, 10000** |
+| **[Teleport](https://goteleport.com/)** | Identity-aware access plane for SSH, Kubernetes, databases, RDP, and web apps using short-lived certificates. | **~$15/resource/month** (Team tier est. $12–$18/TPR/mo; Enterprise Cloud ~$24–$40+/TPR/mo; self-hosted from ~$15k/yr) | **14-day free trial** on Teleport Enterprise Cloud (full managed tenant with baseline audit/session storage); **Community Edition free forever** (self-hosted OSS core without enterprise SSO/compliance) |
+| **[Twingate](https://www.twingate.com/)** | Zero trust access platform with an Identity Firewall delivering least-privilege, just-in-time access without exposing public endpoints. | **$5/user/month** billed annually (Teams plan, up to 50–100 users); Business from **$10/user/month** annual | **Free forever** (Starter plan): up to **5 users** (+1 admin), **5 devices/user**, and **10 remote networks** |
+| **[Pomerium](https://www.pomerium.com/)** | Identity-aware reverse proxy with per-request OIDC/SAML authorization, context-aware policies, and Kubernetes ingress. | **$7/user/month** billed annually (**$9/user/month** monthly) for Pomerium Zero Business (managed control plane) | **Free forever** (Pomerium Zero Personal): **1 cluster**, **10 routes**, **5 policies**, **1 custom domain** (plus free self-hosted OSS Pomerium Core) |
+| **[Inlets](https://inlets.dev/)** | Cloud-native L4 TCP/HTTP/WebSocket tunnel and reverse proxy for exposing local and private services behind NAT. | **$25/month** (inlets Personal, non-commercial); **$50/month** (inlets Pro Commercial); **$250/month** (inlets Uplink) | **14-day free trial** of inlets Pro via evaluation JWT license key (OSS `inlets` CLI is free forever for HTTP/WebSocket only, no raw L4 TCP) |
 
 ## Open-Source GitHub Projects
 
