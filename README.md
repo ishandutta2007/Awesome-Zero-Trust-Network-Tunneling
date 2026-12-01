@@ -39,35 +39,99 @@ The standalone **Zero Trust Network Access (ZTNA)** and network tunneling market
 
 ## Open-Source GitHub Projects
 
-- **[Pangolin](https://github.com/fosrl/pangolin)**  
-  Self-hosted identity-based remote access platform with tunneled reverse proxy and WireGuard-based P2P VPN; provides browser-based app access with zero-trust policies, automatic SSL, and a dashboard UI; dual-licensed AGPL-3.0 and Fossorial Commercial License [citation:5][citation:12].
+Sorted by GitHub star count (descending). Each star badge links directly to the repository's stargazers page.
 
-- **[bore](https://github.com/ekzhang/bore)**  
-  Minimalist TCP tunnel in Rust (~400 lines) that exposes local ports through a remote server; simple to self-host, unopinionated, and distributed via Homebrew, AUR, Docker, and prebuilt binaries; no built-in TLS or auth—bring your own [citation:7].
+- **[frp (fast reverse proxy)](https://github.com/fatedier/frp)** [![GitHub stars](https://img.shields.io/github/stars/fatedier/frp?style=social&color=white)](https://github.com/fatedier/frp/stargazers)  
+  Widely deployed reverse proxy for exposing local servers behind NAT or firewalls; supports TCP, UDP, HTTP, HTTPS, and STCP via INI/YAML/JSON configs across homelab and enterprise environments.
 
-- **[Gatecrash](https://github.com/jclement/gatecrash)**  
-  Self-hosted tunnel server positioning itself as an open alternative to Cloudflare Tunnel and ngrok; uses SSH as the transport layer, with automatic Let's Encrypt TLS, passkey/OIDC admin auth, HTTP and TCP tunnels, and an admin panel; ships as two binaries (~15 MB server, ~7 MB client) [citation:6][citation:13].
+- **[Caddy](https://github.com/caddyserver/caddy)** [![GitHub stars](https://img.shields.io/github/stars/caddyserver/caddy?style=social&color=white)](https://github.com/caddyserver/caddy/stargazers)  
+  Extensible, memory-safe reverse proxy and web server in Go with automatic Let's Encrypt HTTPS, mTLS termination, and plugin support for forward-auth zero trust pipelines.
 
-- **[localtunnel](https://github.com/localtunnel/localtunnel)**  
-  Simple Node.js-based tunnel that assigns a public URL (e.g., `https://xyz.localtunnel.me`) to a local port; lightweight and easy to run, though the public server is best-effort and not suited for production.
+- **[Traefik](https://github.com/traefik/traefik)** [![GitHub stars](https://img.shields.io/github/stars/traefik/traefik?style=social&color=white)](https://github.com/traefik/traefik/stargazers)  
+  Cloud-native application proxy and edge router featuring dynamic service discovery, automatic TLS, and ForwardAuth middleware for identity-aware ingress.
 
-- **[Headscale](https://github.com/juanfont/headscale)**  
-  Open-source, self-hosted implementation of the Tailscale control server; enables WireGuard mesh networking with ACLs without relying on Tailscale's hosted coordination plane (note: Funnel itself is a Tailscale service feature, not replicated by Headscale).
+- **[Headscale](https://github.com/juanfont/headscale)** [![GitHub stars](https://img.shields.io/github/stars/juanfont/headscale?style=social&color=white)](https://github.com/juanfont/headscale/stargazers)  
+  Open-source, self-hosted implementation of the Tailscale control server; enables WireGuard mesh networking with ACLs without relying on Tailscale's hosted coordination plane.
 
-- **[rathole](https://github.com/rathole-org/rathole)**  
-  Lightweight, high-performance reverse proxy for NAT traversal written in Rust; supports TCP/UDP forwarding, TLS encryption, and token-based authentication; a more feature-rich alternative to bore for self-hosted tunneling.
+- **[Tailscale (Client)](https://github.com/tailscale/tailscale)** [![GitHub stars](https://img.shields.io/github/stars/tailscale/tailscale?style=social&color=white)](https://github.com/tailscale/tailscale/stargazers)  
+  Open-source WireGuard-based mesh VPN client supporting NAT traversal, MagicDNS, ACLs, and identity-provider SSO integration.
 
-- **[frp (fast reverse proxy)](https://github.com/fatedier/frp)**  
-  Widely deployed reverse proxy for exposing local servers behind NAT or firewalls; supports TCP, UDP, HTTP, HTTPS, and STCP; configuration via INI/YAML/JSON, with a long track record of production use in homelab and enterprise contexts.
+- **[nps](https://github.com/ehang-io/nps)** [![GitHub stars](https://img.shields.io/github/stars/ehang-io/nps?style=social&color=white)](https://github.com/ehang-io/nps/stargazers)  
+  Lightweight, high-performance intranet penetration and NAT traversal proxy server supporting TCP, UDP, SOCKS5, HTTP, and P2P tunnels with a full web management dashboard.
 
-### Additional Strong Open-Source Options
+- **[NetBird](https://github.com/netbirdio/netbird)** [![GitHub stars](https://img.shields.io/github/stars/netbirdio/netbird?style=social&color=white)](https://github.com/netbirdio/netbird/stargazers)  
+  Open-source, self-hostable Zero Trust networking platform powered by peer-to-peer WireGuard, SSO/OIDC authentication, posture checks, and granular network access policies.
 
-- **Chisel** — TCP/UDP tunnel over HTTP, using SSH transport; useful for traversing restrictive firewalls.
-- **sish** — Open-source serveo/ngrok alternative providing HTTP(S)/TCP tunnels with SSH remote port forwarding, including a web dashboard.
-- **tunnelto** — Expose local ports via a public URL, with a self-hostable server written in Rust.
-- **WireGuard** — The underlying transport primitive used by Tailscale, Pangolin, and others; not a tunnel manager itself but often the base layer for custom zero trust stacks.
+- **[Authelia](https://github.com/authelia/authelia)** [![GitHub stars](https://img.shields.io/github/stars/authelia/authelia?style=social&color=white)](https://github.com/authelia/authelia/stargazers)  
+  OpenID Certified SSO and Multi-Factor Authentication portal designed to sit behind reverse proxies and tunnel endpoints to enforce zero trust application access.
 
-**Frameworks for building custom systems**: Combine **Pangolin** for identity-aware web app exposure with P2P fallback, **Gatecrash** for SSH-based tunnels with automatic TLS, and **bore** or **rathole** for lightweight TCP forwarding. Use **Headscale** if you need self-hosted WireGuard mesh coordination. For production web ingress, pair **frp** or **sish** with an identity-aware proxy like **Pomerium** or **Authelia**.
+- **[Pangolin](https://github.com/fosrl/pangolin)** [![GitHub stars](https://img.shields.io/github/stars/fosrl/pangolin?style=social&color=white)](https://github.com/fosrl/pangolin/stargazers)  
+  Self-hosted identity-based remote access platform with a tunneled reverse proxy and WireGuard-based P2P VPN; provides browser-based app access, zero-trust policies, automatic SSL, and a dashboard UI.
+
+- **[localtunnel](https://github.com/localtunnel/localtunnel)** [![GitHub stars](https://img.shields.io/github/stars/localtunnel/localtunnel?style=social&color=white)](https://github.com/localtunnel/localtunnel/stargazers)  
+  Simple Node.js-based tunnel that assigns a public URL (e.g., `https://xyz.localtunnel.me`) to a local port for quick testing and webhook development.
+
+- **[Teleport](https://github.com/gravitational/teleport)** [![GitHub stars](https://img.shields.io/github/stars/gravitational/teleport?style=social&color=white)](https://github.com/gravitational/teleport/stargazers)  
+  Open-source zero trust infrastructure access plane replacing static keys and VPNs with short-lived certificates for SSH, Kubernetes, databases, and internal web apps.
+
+- **[Nebula](https://github.com/slackhq/nebula)** [![GitHub stars](https://img.shields.io/github/stars/slackhq/nebula?style=social&color=white)](https://github.com/slackhq/nebula/stargazers)  
+  Scalable overlay networking tool built at Slack using mutual cryptographic identity certificates, Noise protocol encryption, and security-group firewall rules.
+
+- **[GOST (GO Simple Tunnel)](https://github.com/ginuerzh/gost)** [![GitHub stars](https://img.shields.io/github/stars/ginuerzh/gost?style=social&color=white)](https://github.com/ginuerzh/gost/stargazers)  
+  Multi-protocol encrypted tunnel and proxy chain written in Go, supporting TLS, WebSocket, QUIC, SSH, and port forwarding for secure traffic routing.
+
+- **[ZeroTier](https://github.com/zerotier/ZeroTierOne)** [![GitHub stars](https://img.shields.io/github/stars/zerotier/ZeroTierOne?style=social&color=white)](https://github.com/zerotier/ZeroTierOne/stargazers)  
+  Encrypted peer-to-peer virtual networking and software-defined Ethernet switch with NAT traversal and zero-trust flow rules.
+
+- **[cloudflared](https://github.com/cloudflare/cloudflared)** [![GitHub stars](https://img.shields.io/github/stars/cloudflare/cloudflared?style=social&color=white)](https://github.com/cloudflare/cloudflared/stargazers)  
+  Official open-source Cloudflare Tunnel daemon establishing outbound-only encrypted connections from origin servers to Cloudflare's global edge.
+
+- **[Chisel](https://github.com/jpillora/chisel)** [![GitHub stars](https://img.shields.io/github/stars/jpillora/chisel?style=social&color=white)](https://github.com/jpillora/chisel/stargazers)  
+  Fast TCP/UDP tunnel transported over HTTP and secured via SSH, ideal for traversing restrictive corporate or cloud firewalls as a single Go binary.
+
+- **[OAuth2 Proxy](https://github.com/oauth2-proxy/oauth2-proxy)** [![GitHub stars](https://img.shields.io/github/stars/oauth2-proxy/oauth2-proxy?style=social&color=white)](https://github.com/oauth2-proxy/oauth2-proxy/stargazers)  
+  Reverse proxy and middleware providing OIDC, Google, GitHub, and Entra ID authentication in front of internal web applications and tunnel exits.
+
+- **[rathole](https://github.com/rathole-org/rathole)** [![GitHub stars](https://img.shields.io/github/stars/rathole-org/rathole?style=social&color=white)](https://github.com/rathole-org/rathole/stargazers)  
+  Lightweight, high-performance reverse proxy for NAT traversal written in Rust; supports TCP/UDP forwarding, Noise/TLS encryption, and token-based authentication.
+
+- **[sshuttle](https://github.com/sshuttle/sshuttle)** [![GitHub stars](https://img.shields.io/github/stars/sshuttle/sshuttle?style=social&color=white)](https://github.com/sshuttle/sshuttle/stargazers)  
+  Transparent proxy server functioning as an over-SSH VPN without requiring remote admin privileges, supporting TCP and DNS tunneling.
+
+- **[bore](https://github.com/ekzhang/bore)** [![GitHub stars](https://img.shields.io/github/stars/ekzhang/bore?style=social&color=white)](https://github.com/ekzhang/bore/stargazers)  
+  Minimalist TCP tunnel in Rust (~400 lines) that exposes local ports through a self-hosted remote server; unopinionated and distributed via Homebrew, AUR, and Docker.
+
+- **[tunnelto](https://github.com/agrinman/tunnelto)** [![GitHub stars](https://img.shields.io/github/stars/agrinman/tunnelto?style=social&color=white)](https://github.com/agrinman/tunnelto/stargazers)  
+  Rust-based tool and self-hostable server for exposing local web servers to the public internet over WebSocket tunnels.
+
+- **[Pomerium](https://github.com/pomerium/pomerium)** [![GitHub stars](https://img.shields.io/github/stars/pomerium/pomerium?style=social&color=white)](https://github.com/pomerium/pomerium/stargazers)  
+  Identity- and context-aware access proxy enforcing per-request authorization against OIDC/SAML providers in front of internal apps and APIs.
+
+- **[sish](https://github.com/antoniomika/sish)** [![GitHub stars](https://img.shields.io/github/stars/antoniomika/sish?style=social&color=white)](https://github.com/antoniomika/sish/stargazers)  
+  Open-source serveo/ngrok alternative providing HTTP(S), WS(S), and TCP tunnels to localhost using only SSH remote port forwarding and a web dashboard.
+
+- **[WireGuard (wireguard-go)](https://github.com/WireGuard/wireguard-go)** [![GitHub stars](https://img.shields.io/github/stars/WireGuard/wireguard-go?style=social&color=white)](https://github.com/WireGuard/wireguard-go/stargazers)  
+  Go userspace implementation of the WireGuard cryptographic tunnel protocol that serves as the transport foundation for Tailscale, NetBird, Pangolin, and DefGuard.
+
+- **[OpenZiti](https://github.com/openziti/ziti)** [![GitHub stars](https://img.shields.io/github/stars/openziti/ziti?style=social&color=white)](https://github.com/openziti/ziti/stargazers)  
+  Programmable zero-trust overlay network and embedded SDKs enabling dark services with zero open listening ports on the public internet.
+
+- **[Octelium](https://github.com/octelium/octelium)** [![GitHub stars](https://img.shields.io/github/stars/octelium/octelium?style=social&color=white)](https://github.com/octelium/octelium/stargazers)  
+  FOSS self-hosted unified zero trust secure access platform functioning as a ZTNA control plane, API/AI/MCP gateway, and ngrok alternative.
+
+- **[Ory Oathkeeper](https://github.com/ory/oathkeeper)** [![GitHub stars](https://img.shields.io/github/stars/ory/oathkeeper?style=social&color=white)](https://github.com/ory/oathkeeper/stargazers)  
+  Cloud-native BeyondCorp-inspired Identity & Access Proxy (IAP) that authenticates, authorizes, and mutates incoming HTTP(S) requests.
+
+- **[DefGuard](https://github.com/DefGuard/defguard)** [![GitHub stars](https://img.shields.io/github/stars/DefGuard/defguard?style=social&color=white)](https://github.com/DefGuard/defguard/stargazers)  
+  Self-hosted Zero-Trust VPN and access management platform built in Rust adding native WireGuard 2FA/MFA, OIDC SSO, and hardware key support.
+
+- **[inlets-pro](https://github.com/inlets/inlets-pro)** [![GitHub stars](https://img.shields.io/github/stars/inlets/inlets-pro?style=social&color=white)](https://github.com/inlets/inlets-pro/stargazers)  
+  Cloud-native L4 TCP and HTTP tunnel client/server bridging private clusters and local services to public exit nodes over WebSockets.
+
+- **[Gatecrash](https://github.com/jclement/gatecrash)** [![GitHub stars](https://img.shields.io/github/stars/jclement/gatecrash?style=social&color=white)](https://github.com/jclement/gatecrash/stargazers)  
+  Self-hosted tunnel server using SSH as the transport layer with automatic Let's Encrypt TLS, passkey/OIDC admin auth, HTTP/TCP tunnels, and two compact binaries.
+
+**Frameworks for building custom systems**: Combine **Pangolin** or **Octelium** for identity-aware web app exposure, **Gatecrash** for SSH-based tunnels with automatic TLS, and **bore** or **rathole** for lightweight TCP forwarding. Use **Headscale**, **NetBird**, or **DefGuard** for self-hosted WireGuard mesh coordination. For production web ingress, pair **frp**, **sish**, **Caddy**, or **Traefik** with an identity-aware proxy like **Pomerium**, **Authelia**, **OAuth2 Proxy**, or **Ory Oathkeeper**.
 
 ## How to Contribute
 
